@@ -6,7 +6,7 @@ Each project follows the same outline: the problem, how it is built, how I evalu
 
 **Problem.** A restaurant coordinator changes a request from 32 guests to 40 while the menu stays the same. The assistant must remember the menu, update the headcount and recalculate the quote and the deposit. The restaurant and its policies are fictional.
 
-**Architecture.** A Next.js interface with a Python engine. A router picks typed LangChain tools. Handbook search combines TF-IDF and SVD with a LangChain in-memory vector store, and a calculator handles the numbers. Questions work in English and German.
+**Architecture.** A Next.js interface with a Python engine. A router picks typed LangChain tools. Handbook search combines TF-IDF and SVD with a LangChain in-memory vector store, and a calculator handles the numbers. Questions work in English and German. [Code](https://github.com/techmazewebdesign/linden-table-assistant)
 
 **Evaluation.** I ran 100 written questions, half English and half German, through two ways of searching the same handbook.
 
