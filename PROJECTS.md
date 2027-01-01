@@ -23,7 +23,7 @@ With a local Qwen 2.5 7B model writing the answers from the event desk search, 8
 
 ## Interview Coach
 
-**Problem.** People preparing for restaurant manager interviews rarely get specific feedback on their own answers. The coach gives structured feedback, asks one follow-up question, and lets the candidate revise and compare. [Live site](https://huumalaya.com)
+**Problem.** People preparing for restaurant manager interviews rarely get specific feedback on their own answers. The coach gives structured feedback, asks one follow-up question, and lets the candidate revise and compare. [Live site](https://huumalaya.com) · [Code](https://github.com/techmazewebdesign/restaurant-interview-coach)
 
 **Architecture.** A static Next.js and React site on Firebase Hosting, with Firebase Auth and Firestore. A Cloudflare Worker calls Claude through OpenRouter. A Python and Streamlit lab compares prompt designs.
 
